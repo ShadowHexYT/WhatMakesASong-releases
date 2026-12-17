@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "whatmakesasong",
+  "name": "What Makes a Song",
+  "type": "app",
+  "description": "Break any song down into vocals, drums, bass, guitar, keys and more. Mute or solo any part, make karaoke versions, change speed and key, and watch the song come apart in the Deep dive.",
+  "author": "Hunter",
+  "asset": "_x64-setup.exe",
+  "installArgs": [
+    "/S"
+  ],
+  "detectName": "What Makes a Song",
+  "category": "Apps",
+  "icon": "icon.png"
+}
